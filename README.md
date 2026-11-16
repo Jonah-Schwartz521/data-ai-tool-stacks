@@ -20,7 +20,17 @@ Which tools and skills show up most in data analyst, data scientist, and AI/ML j
 Coming soon.
 
 ## Findings
-Coming soon.
+![Share of postings mentioning each tool, by role](figures/tool_share_by_role.png)
+
+**Figure 1.** Percent of analyst (n=49), data science (n=67), and AI/ML (n=140) postings that mention each tool, from 256 postings across 29 Greenhouse and Lever company job boards in November 2026.
+
+*Preliminary: based on the first snapshot(s). Weekly snapshots continue through Nov 29.*
+
+### Preliminary findings
+- **SQL splits the roles.** It's in about 92% of analyst and 95% of data science postings, but only about 21% of AI/ML postings.
+- **Python is near-universal for data science (about 95%)** but shows up in only about 59% of analyst and 51% of AI/ML postings. The AI/ML number is lower than I expected. ML postings may treat Python as a given, or the title rules may be pulling in some AI roles that don't involve coding. I'll check this next week.
+- **Each role has its own signature tools.** Analysts lean on BI and modern-data-stack tools (Tableau and dbt about 31%, Looker about 27%, Snowflake about 25%). Data science is the only role where R matters (about 58%). AI/ML has PyTorch (about 37%), Spark (about 35%), cloud platforms (AWS about 24%), and LLM frameworks (about 19%), which basically never appear in the other two roles.
+- **Overlap is low overall.** Data science and AI/ML overlap the most (Jaccard about 0.38: SQL, Python, Spark). Analyst and AI/ML overlap the least (about 0.18: only SQL and Python). So SQL plus Python is the shared core, and everything past that is role-specific.
 
 ## How to reproduce
 Coming soon. The collector code lives in [job-market](https://github.com/Jonah-Schwartz521/job-market).
