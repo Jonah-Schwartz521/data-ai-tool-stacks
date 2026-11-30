@@ -34,3 +34,5 @@ I classify each posting's role from its title with regular expressions (AI/ML fi
 2. Get a database. Either run the [job-market](https://github.com/Jonah-Schwartz521/job-market) collector daily, or copy a consistent snapshot of a running one with `sqlite3 data/jobs.db ".backup /tmp/jobs_snapshot.db"` and save it here as `data/raw/jobs_snapshot.db`.
 3. Run [analysis.ipynb](analysis.ipynb) top to bottom. It writes `data/clean/postings.csv`, `data/sample_postings.csv`, and `figures/tool_share_by_role.png`.
 
+## AI use
+I used an AI assistant to help write and debug the code (collection, cleaning, and analysis in the notebook)
